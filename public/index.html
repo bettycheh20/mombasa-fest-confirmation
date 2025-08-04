@@ -61,7 +61,7 @@
         <p>Enter your ticket details below to confirm your booking.</p>
         <input type="text" id="name" placeholder="Your Full Name (Optional)" />
         <input type="text" id="ticketNumber" placeholder="Ticket Number" required />
-        <input type="text" id="eventName" placeholder="Event Name (Only 'kasarani' allowed)" required />
+        <input type="text" id="eventName" placeholder="Event Name (Only 'mombasa' allowed)" required />
         <button onclick="confirmTicket()">Confirm Ticket</button>
         <div id="confirmationMessage" class="confirmation">
             <span id="confirmationText"></span><br />
@@ -90,7 +90,7 @@
 
             if (ticket && event) {
                 const isValidTicket = allowedBarcodes.includes(ticket);
-                const isValidEvent = event === "kasarani";
+                const isValidEvent = event === "mombasa";
 
                 if (isValidTicket && isValidEvent) {
                     confirmationText.textContent = `🎉 You're ticket is valid!`;
